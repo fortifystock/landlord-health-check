@@ -1,0 +1,13 @@
+{
+  "name": "fortify-landlord-health-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Landlord Portfolio Health Check - Fortify Stock Ltd",
+  "scripts": {
+    "test": "node tools/test-scoring.js",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
